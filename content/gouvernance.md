@@ -10,7 +10,7 @@ La normalisation des échanges d'information des transports publics est réalis�
 
 La CN03 est constitué de nombreux groupes de travail (GT) qui travaillent sur un périmètre particulier des données du transport public. Parmi eux, le **GT7** (le Groupe de Travail numéro 7, dédié à l'information voyageur et à l'exploitation des services de mobilité) a pour mission principale du GT7 est de piloter et de maintenir les profils France des normes européennes NeTEx et SIRI. 
 
-Pour se faire, le GT7 se charge de récolter et consolider les demandes d'évolutions des acteurs français concernant NeTEx, SIRI et d'autres normes issues de l'écosystème Transmodel (notamment OJP et OpRa).
+Pour se faire, le GT7 se charge de récolter et consolider les demandes d'évolutions des acteurs français concernant NeTEx, SIRI et d'autres normes issues de l'écosystème Transmodel (notamment OJP et OpRa). Les membres du GT7 représentent, entre autres, les autorités de contrôle, les institutions, les autorités organisatrices de transports, les opérateurs, les industriels et développeurs de solutions et de systèmes informatiques ayant pour objet l’aide à l’exploitation du transport public et l’information des voyageurs.
 
 Le GT7 est ouvert à tous : [Rejoindre le GT7 et participer aux discussions](/gouvernance/#contacter-le-gt7)
 
